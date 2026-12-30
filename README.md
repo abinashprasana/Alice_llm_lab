@@ -110,7 +110,6 @@ alice-mini-llm/
 │   └── inference.py             # Shared inference helpers
 │
 ├── Execution_Guide.md
-├── Project_Report.md
 ├── requirements.txt
 └── pyproject.toml
 ```
@@ -120,6 +119,8 @@ alice-mini-llm/
 ## ⚙️ Setup and run
 
 ```bash
+git clone https://github.com/abinashprasana/Alice_llm_lab.git
+cd Alice_llm_lab/alice-mini-llm
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -127,17 +128,17 @@ pip install -r requirements.txt
 
 Prepare data:
 ```bash
-python src/data_prep/dataset_builder.py
+python -m src.data_prep.dataset_builder
 ```
 
 Train model:
 ```bash
-python src/model/train.py
+python -m src.model.train
 ```
 
 Generate text:
 ```bash
-python src/model/generate.py --prompt "Alice was beginning to"
+python -m src.model.generate --prompt "Alice was beginning to"
 ```
 
 Run the UI:
